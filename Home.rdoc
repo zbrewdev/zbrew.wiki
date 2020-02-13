@@ -42,11 +42,11 @@ Other values in globalprops.json may need to be customized as well, the default 
 
 **Installation of Software:**
 
-zbrew install eqae20  (for debug .. repo => zbrew-eqa) 
-zbrew install fek320  (for z/OS Explorer 3.2.0 .. repo => zbrew-fek)
-zbrew install fek311 (for z/OS Explorer 3.1.1 .. repo => zbrew-fek)
-zbrew install bgz106 (for DBB .. repo => zbrew-bgz)
-zbrew install zhw110 (for "hello world" sample/IVP .. repo => zbrew-zhw)
+* zbrew install eqae20  (for debug .. repo => zbrew-eqa) 
+* zbrew install fek320  (for z/OS Explorer 3.2.0 .. repo => zbrew-fek)
+* zbrew install fek311 (for z/OS Explorer 3.1.1 .. repo => zbrew-fek)
+* zbrew install bgz106 (for DBB .. repo => zbrew-bgz)
+* zbrew install zhw110 (for "hello world" sample/IVP .. repo => zbrew-zhw)
 
 You must clone the appropriate Repo to perform any of the above.
 
