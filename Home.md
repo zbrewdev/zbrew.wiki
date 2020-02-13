@@ -1,12 +1,12 @@
 Welcome to the zbrew wiki!
 
 Repo Name   Acronynm     Description    
-zbrew-eqa    eqae20      z/OS Debugger 14.2.0
-zbrew-fek    fek311      z/OS Explorer 3.1.1
-zbrew-fek    fek320      z/OS Explorer 3.2.0
-zbrew-bgz    bgz106      DBB 1.0.6
-zbrew-igy    igy630      Cobol 6.3.0
-zbrew-zhw    zhw110      Hello World IVP
+* zbrew-eqa    eqae20      z/OS Debugger 14.2.0
+* zbrew-fek    fek311      z/OS Explorer 3.1.1
+* zbrew-fek    fek320      z/OS Explorer 3.2.0
+* zbrew-bgz    bgz106      DBB 1.0.6
+* zbrew-igy    igy630      Cobol 6.3.0
+* zbrew-zhw    zhw110      Hello World IVP
 
 In order to install software you must have ordered it from ShopZ and downloaded the software to z/OS USS
 By default zbrew will look for the software in /tmp/smpnts.XXXXXX (where XXXXXX is the software acronym above).
