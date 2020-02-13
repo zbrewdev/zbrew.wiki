@@ -86,6 +86,7 @@ Note that "zbrew install" will perform the above actions on BASE FUNCTIONS only.
 * zbrew update acronym - Apply-check and Apply all received PTFs in the Global zone
 * zbrew xxxxxx acronym (where xxxxxx is any of the "install steps" listed above, however, note that only the single step is executed)
 * zbrew accept acronym - Accept-check and Accept all applied PTFs (not yet implemented)
+* zbrew configure acronym - Run post-apply steps to enable software functionality (in some cases this is an IVP only)
 
 
 
