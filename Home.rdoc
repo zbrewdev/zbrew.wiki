@@ -69,7 +69,7 @@ You must clone the appropriate Repo to install any of the above.
 The Install is restartable using the -r option at any of the above steps, so for example to restart the install of debug at the smpconfig step (bypassing the pre-requisite check) you could run:
 ==> zbrew -r smpconfig install eqae20
 
-Note that "zbrew install" will perform the above actions on BASE FUNCTIONS only. PTF's can be applied (see zbrew update function below).
+Note that "zbrew install" will perform the above actions on BASE FUNCTIONS only. PTF's can be applied as well using a different function (see zbrew update function below).
 
 === zbrew options
 * -c - clean up any existing files before install (existing files deleted)  
@@ -83,8 +83,9 @@ Note that "zbrew install" will perform the above actions on BASE FUNCTIONS only.
 *  * zbrew smpreceiveptf eqae20 ibmuser.sequential.debug.ptf 
 *  * zbrew smpreceiveptf eqae20 ibmuser.pds.debug.ptfs(ptf0001)
 *  * note that when using PDS only a single PTF can be received at a time so multiple iterations may be required.
-* zbrew update acronym - Apply check and Apply all received PTFs in the Global zone
+* zbrew update acronym - Apply-check and Apply all received PTFs in the Global zone
 * zbrew xxxxxx acronym (where xxxxxx is any of the "install steps" listed above, however, note that only the single step is executed)
+* zbrew accept acronym - Accept-check and Accept all applied PTFs (not yet implemented)
 
 
 
