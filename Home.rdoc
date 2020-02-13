@@ -9,6 +9,8 @@ Welcome to the zbrew wiki!
 * zbrew-igy    (*igy630*)      Cobol 6.3.0
 * zbrew-zhw    (*zhw110*)     Hello World IVP
 
+The "bolded" text above refer to the software acronym. The word "acronym" is used throughout this document and refers to one of the above or other supported zbrew software products.
+
 In order to install software you must have ordered it from ShopZ and downloaded the software to z/OS USS
 By default zbrew will look for the software in /tmp/smpnts.XXXXXX (where XXXXXX is the software acronym above).
 If you want to download the software to an alternate location (not /tmp) you can update ../zbrew/properties/zbrewprops.json and set ZBREW_TMP to the location of your choice. You can also export these settings as variables to override. (eg export ZBREW_TMP=/mytmp)
@@ -75,10 +77,14 @@ Note that "zbrew install" will perform the above actions on BASE FUNCTIONS only.
 * -v - verbose output
 
 === Other zbrew fuctions
-* zbrew uninstall - Uninstall software (all product and SMP/E datasets/filesystems are deleted)
-* zbrew smpreceiveptf - Receive a PTF into the SMP/E Global zone from a z/OS dataset (seq or pds) 
-* zbrew update - Apply check and Apply all received PTFs in the Global zone
-* zbrew xxxxxx (where xxxxxx is any of the "install steps" listed above, however, note that only the single step is executed)
+* zbrew uninstall acronym - Uninstall software (all product and SMP/E datasets/filesystems are deleted)
+* zbrew smpreceiveptf acronym - Receive a PTF into the SMP/E Global zone from a z/OS dataset (seq or pds). 
+*  * For example 
+*  * zbrew smpreceiveptf eqae20 ibmuser.sequential.debug.ptf 
+*  * zbrew smpreceiveptf eqae20 ibmuser.pds.debug.ptfs(ptf0001)
+*  * note that when using PDS only a single PTF can be received at a time so multiple iterations may be required.
+* zbrew update acronym - Apply check and Apply all received PTFs in the Global zone
+* zbrew xxxxxx acronym (where xxxxxx is any of the "install steps" listed above, however, note that only the single step is executed)
 
 
 
