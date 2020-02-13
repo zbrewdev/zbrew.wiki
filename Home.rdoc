@@ -65,6 +65,20 @@ You must clone the appropriate Repo to install any of the above.
 * smpaccept - Run SMP/E Accept
 
 The Install is restartable using the -r option at any of the above steps, so for example to restart the install of debug at the smpconfig step (bypassing the pre-requisite check) you could run:
+==> zbrew -r smpconfig install eqae20
 
-zbrew -r smpconfig install eqae20
+Note that "zbrew install" will perform the above actions on BASE FUNCTIONS only. PTF's can be applied (see zbrew update function below).
+
+=== zbrew options
+* -c - clean up any existing files before install (existing files deleted)  
+* -r - restart (restart only works in conjunction with the "install" function and only with the above mentioned install steps)
+* -v - verbose output
+
+=== Other zbrew fuctions
+* zbrew uninstall - Uninstall software (all product and SMP/E datasets/filesystems are deleted)
+* zbrew smpreceiveptf - Receive a PTF into the SMP/E Global zone from a z/OS dataset (seq or pds) 
+* zbrew update - Apply check and Apply all received PTFs in the Global zone
+* zbrew xxxxxx (where xxxxxx is any of the "install steps" listed above, however, note that only the single step is executed)
+
+
 
