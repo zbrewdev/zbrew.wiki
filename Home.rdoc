@@ -32,7 +32,7 @@ Here is a sample order file for eqaae20
  }]
 }
 
-**Pre-Requisite Checking:**
+=== Pre-Requisite Checking
 Some setup will also be required in order to satisfy pre-requisite checking.
 ../zbrew/properties/globalprops.json contains values that may need to be set depending on the z/OS release you are running. Values that must be set are CEE2x0_CSI (where x is 2, 3, or 4 .. relating to z/OS 2.2, 2.3, 2.4).
 For ADCD systems this value can be set to MVS.GLOBAL.CSI. 
@@ -41,7 +41,7 @@ ASM160_CSI can also be set to MVS.GLOBAL.CSI
 Other values in globalprops.json may need to be customized as well, the default values are set for ADCD based z/OS systems.
 
 
-**Installation of Software:**
+=== Installation of Software
 
 * zbrew install eqae20  (for debug .. repo => zbrew-eqa) 
 * zbrew install fek320  (for z/OS Explorer 3.2.0 .. repo => zbrew-fek)
@@ -49,6 +49,22 @@ Other values in globalprops.json may need to be customized as well, the default 
 * zbrew install bgz106 (for DBB .. repo => zbrew-bgz)
 * zbrew install zhw110 (for "hello world" sample/IVP .. repo => zbrew-zhw)
 
-You must clone the appropriate Repo to perform any of the above.
+You must clone the appropriate Repo to install any of the above.
 
- 
+
+=== The Install steps
+* zbrew install, will run through the following internal steps (in order as listed):
+* prodreq - pre-requisite checking
+* smpconfig - create and prime the SMP/E Zones
+* receive - perform an SMP/E Receive (either download from SHOPZ or use the local USS file)
+* smpcrdddef - Create product specific DDDEF entries in the SMP/E Zones
+* proddsalloc - Create product specific datasets (Sequential, PDS, PDSE or ZFS) and USS Filesystems
+* smpapplycheck - Run SMP/E Apply Check
+* smpapply - Run SMP/E Apply
+* smpacceptcheck - Run SMP/E Accept Check
+* smpaccept - Run SMP/E Accept
+
+The Install is restartable using the -r option at any of the above steps, so for example to restart the install of debug at the smpconfig step (bypassing the pre-requisite check) you could run:
+
+zbrew -r smpconfig install eqae20
+
