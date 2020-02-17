@@ -47,7 +47,6 @@ On ADCD systems _ASM160_CSI_ can also be set to _MVS.GLOBAL.CSI_
 
 Other values in _globalprops.json_ may need to be customized as well. The default values are set for ADCD based z/OS systems.
 
-
 ###Installation of Software
 
 * zbrew install eqae20  (for IBM Debug Tool: repo => zbrew-eqa) 
@@ -81,16 +80,16 @@ Note that `zbrew install` will perform the above actions on BASE FUNCTIONS only.
 * **-v**: verbose output
 
 ### Other zbrew fuctions
-* zbrew uninstall acronym - Uninstall software (all product and SMP/E datasets/filesystems are deleted)
-* zbrew smpreceiveptf acronym - Receive a PTF into the SMP/E Global zone from a z/OS dataset (seq or pds). 
-*  * For example 
-*  * zbrew smpreceiveptf eqae20 ibmuser.sequential.debug.ptf 
-*  * zbrew smpreceiveptf eqae20 ibmuser.pds.debug.ptfs(ptf0001)
-*  * note that when using PDS only a single PTF can be received at a time so multiple iterations may be required.
-* zbrew update acronym - Apply-check and Apply all received PTFs in the Global zone
-* zbrew xxxxxx acronym (where xxxxxx is any of the "install steps" listed above, however, note that only the single step is executed)
-* zbrew accept acronym - Accept-check and Accept all applied PTFs (not yet implemented)
-* zbrew configure acronym - Run post-apply steps to enable software functionality (in some cases this is an IVP only)
+**zbrew uninstall acronym**: Uninstall software (all product and SMP/E datasets/filesystems are deleted)
+**zbrew smpreceiveptf acronym**: Receive a PTF into the SMP/E Global zone from a z/OS dataset (seq or pds). 
+* For example: 
+* **zbrew smpreceiveptf eqae20 ibmuser.sequential.debug.ptf** 
+* **zbrew smpreceiveptf eqae20 ibmuser.pds.debug.ptfs(ptf0001)**
+* Note:when using a PDS only a single PTF can be received at a time, so multiple iterations may be required.
+**zbrew update acronym**: Apply-check and Apply all received PTFs in the Global zone
+**zbrew xxxxxx acronym:** (where xxxxxx is any of the _install steps_ listed above, however, note that only the single step is executed)
+**zbrew accept acronym**: Accept-check and Accept all applied PTFs (not yet implemented)
+**zbrew configure acronym**: Run post-apply steps to enable software functionality (in some cases this is an IVP only)
 
 
 
